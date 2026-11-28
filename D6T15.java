@@ -7,7 +7,7 @@ public class D6T15 {
 
         String url = "jdbc:mysql://localhost:3306/college_management";
         String user = "root";
-        String password = "your_password";
+        String password = "bharath66143";
 
         try {
 
